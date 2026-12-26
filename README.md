@@ -7,7 +7,7 @@ This repository contains my Python learning journey.
 - Conditions
 - Loops
 - Functions
-
+- OOPS(Object Oriented Programming System) 
 ## Author:
 Prashant Singh
 
